@@ -11,6 +11,11 @@
 	"version": "v0.1.0",
 	"developer": "membercatcousin",
 	"description": "A geode mod that lets mod developpers use cocos' lua support to make geode mods in lua.",
+	"api": {
+		"include": [
+			"include/*.hpp"
+			]
+	}
 	"dependencies": {
 		"geode.node-ids": ">=v1.24.0"
 	}
