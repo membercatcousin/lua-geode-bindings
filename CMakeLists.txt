@@ -16,4 +16,14 @@ endif()
 
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
+target_include_directories(${PROJECT_NAME} PUBLIC
+    include
+    $ENV{GEODE_SDK}/loader/include/Geode/cocos
+    src/cocos_lua/lua
+    src/cocos_lua/tolua
+    src/cocos_lua/cocos2dx_support
+)
+
+target_compile_definitions(${PROJECT_NAME} PRIVATE LUABINDINGS_EXPORTING)
+
 setup_geode_mod(${PROJECT_NAME})
