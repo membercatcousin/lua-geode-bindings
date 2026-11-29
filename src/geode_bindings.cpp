@@ -6,7 +6,7 @@ static int lua_log_info(lua_State* L) {
 
 static int lua_log_warn(lua_State* L) {
     const char* msg = luaL_checkstring(L, 1);
-    geode::log::warn("{}," msg);
+    geode::log::warn("{}", msg);
     return 0;
 }
 
