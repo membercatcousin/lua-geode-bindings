@@ -1,3 +1,10 @@
+#include <Geode/Geode.hpp>
+
+extern "C" {
+    #include <lua.h>
+    #include <lauxlib.h>
+}
+
 static int lua_log_info(lua_State* L) {
     const char* msg = luaL_checkstring(L, 1);
     geode::log::info("{}", msg);
